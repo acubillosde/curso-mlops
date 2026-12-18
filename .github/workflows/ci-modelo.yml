@@ -1,0 +1,56 @@
+name: CI - Validacion de Modelo
+
+# Template base para los labs de CI/CD (ver 04-stack-tecnico y
+# infra-curso-mlops/infra/github-actions/README.md). Cada lab lo copia y
+# extiende con sus propios pasos de entrenamiento/validacion de metricas.
+#
+# NOTA: requiere el checkout adicional de infra-curso-mlops de abajo --
+# infra/ salió del monorepo a su propio repositorio compartido por los
+# 5 casos (ver infra-curso-mlops/README.md). Reemplaza <ORG> por la
+# organización/usuario real una vez que ese repo esté publicado -- esto
+# no se pudo probar en vivo porque ningún repo del curso está
+# publicado todavía.
+
+on:
+  pull_request:
+    branches: [ main ]
+  push:
+    branches: [ main ]
+
+jobs:
+  test-and-validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del codigo
+        uses: actions/checkout@v4
+
+      - name: Checkout de infra-curso-mlops (stack compartido)
+        uses: actions/checkout@v4
+        with:
+          repository: <ORG>/infra-curso-mlops
+          path: infra-curso-mlops
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r infra-curso-mlops/infra/docker/requirements.txt
+
+      - name: Lint (flake8)
+        run: flake8 . --max-line-length=100 --exclude=.venv,build
+
+      - name: Ejecutar tests unitarios
+        run: pytest -v --tb=short
+
+      # TODO (lab): entrenar el modelo y registrar la corrida en MLflow
+      # - name: Entrenar y registrar modelo
+      #   run: python train.py
+
+      # TODO (lab): bloquear el PR si el modelo no supera un umbral minimo
+      # - name: Validar metricas del modelo
+      #   run: python validate_metrics.py --min-accuracy 0.80

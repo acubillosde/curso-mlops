@@ -1,0 +1,102 @@
+name: CI - Lab Nivel 1 (tracking y versionado)
+
+# Extiende la plantilla base (.github/workflows/ci-modelo.yml, ver
+# infra-curso-mlops/infra/github-actions/README.md) con los pasos
+# concretos de este lab: lint + pruebas unitarias del módulo de feature
+# engineering. Esto es, literalmente, el "CI básico para testing de
+# código" del Nivel 1 -- no entrena ni promueve ningún modelo (eso
+# empieza en el lab de Nivel 2).
+#
+# NOTA: requiere los checkouts adicionales de infra-curso-mlops y
+# caso-A-banca de abajo -- ambos salieron de este monorepo a sus
+# propios repos (ver 03-casos-harvard/README.md e infra-curso-mlops/).
+# Reemplaza <ORG> una vez publicados (sin probar en vivo: ningún repo
+# del curso está publicado todavía). El filtro de `paths` ya no puede
+# incluir el paquete banca -- vive en otro repositorio y GitHub
+# Actions no puede filtrar por rutas de un repo externo.
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "04-stack-tecnico/lab-nivel1-semiautomatizado/**"
+      - ".github/workflows/ci-lab-nivel1-semiautomatizado.yml"
+  push:
+    branches: [main]
+    paths:
+      - "04-stack-tecnico/lab-nivel1-semiautomatizado/**"
+
+defaults:
+  run:
+    working-directory: 04-stack-tecnico/lab-nivel1-semiautomatizado
+
+jobs:
+  test-and-lint:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del codigo
+        uses: actions/checkout@v4
+
+      - name: Checkout de infra-curso-mlops (stack compartido)
+        uses: actions/checkout@v4
+        with:
+          repository: <ORG>/infra-curso-mlops
+          path: infra-curso-mlops
+
+      - name: Checkout de caso-A-banca (paquete banca)
+        uses: actions/checkout@v4
+        with:
+          # DECISIÓN: esta CI corre contra una RAMA DE REFERENCIA ya
+          # resuelta, no contra el fork de cada estudiante (no hay forma
+          # de que un workflow de curso-mlops sepa cuál es "el fork de
+          # este mismo estudiante" en otro repositorio). La referencia
+          # tiene que ser caso-A-banca-solucion, no caso-A-banca-estudiante: los
+          # TODO de este caso especifican la implementación esperada con
+          # el detalle suficiente para que "implementarlo bien" y "la
+          # solución" sean la misma cosa -- una rama de referencia en el
+          # repo PÚBLICO filtraría la respuesta del ejercicio.
+          #
+          # Requiere el secreto CASO_A_BANCA_SOLUCIONES_TOKEN (un token
+          # de acceso -- fine-grained o classic con `repo` -- con
+          # permiso de LECTURA sobre caso-A-banca-solucion) creado en
+          # Settings > Secrets and variables > Actions de curso-mlops.
+          #
+          # ADVERTENCIA DE SEGURIDAD: GitHub no expone secretos a
+          # workflows disparados por `pull_request` desde un fork -- por
+          # eso este patrón es seguro SOLO si los estudiantes contribuyen
+          # vía fork + PR (el flujo recomendado). Si en cambio tienen
+          # push directo a ramas de este mismo repositorio, sí podrían
+          # ver el secreto (y con él, potencialmente exfiltrar la
+          # solución modificando este workflow) -- en ese escenario, usa
+          # un ambiente de GitHub con reviewers obligatorios para este
+          # secreto, o revoca el acceso de escritura directo.
+          repository: <ORG>/caso-A-banca-solucion
+          # (`nivel-1-semiautomatizado`: `nivel-0-manual` solo trae el notebook, no el paquete `banca`.)
+          ref: nivel-1-semiautomatizado
+          token: ${{ secrets.CASO_A_BANCA_SOLUCIONES_TOKEN }}
+          path: caso-A-banca
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias (lab + paquete banca)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r ../../infra-curso-mlops/infra/docker/requirements.txt
+          pip install -e ../../caso-A-banca/proyecto-analitico
+
+      - name: Lint (flake8)
+        run: flake8 src/ tests/ --max-line-length=100
+
+      - name: Ejecutar tests unitarios de feature engineering
+        run: pytest tests/ -v --tb=short
+
+      - name: Entrenar y registrar una corrida de referencia en MLflow
+        run: python -m src.train --c 1.0
+        # No usa --registrar en CI: el Model Registry con SQLite no está
+        # pensado para escrituras concurrentes de runners efímeros. El
+        # registro real ocurre en el pipeline de infra-curso-mlops (Nivel 1) o
+        # en el pipeline orquestado de lab-nivel2-cicd (Nivel 2).

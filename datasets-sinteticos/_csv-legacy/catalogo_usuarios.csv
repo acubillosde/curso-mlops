@@ -1,0 +1,1001 @@
+user_id,segmento,ciudad
+USR-00000,recurrente,Nueva Vietman
+USR-00001,vip,San Óscar de la Montaña
+USR-00002,recurrente,Nueva Tailandia
+USR-00003,vip,Vieja Argentina
+USR-00004,recurrente,Nueva España
+USR-00005,recurrente,Nueva República de Macedonia del Norte
+USR-00006,nuevo,Vieja Estados Unidos de América
+USR-00007,recurrente,San Nayeli los bajos
+USR-00008,recurrente,Nueva Trinidad y Tabago
+USR-00009,vip,San Ana los bajos
+USR-00010,recurrente,Nueva Israel
+USR-00011,nuevo,Nueva Letonia
+USR-00012,recurrente,Vieja Jamaica
+USR-00013,nuevo,San Benjamín los altos
+USR-00014,nuevo,San Magdalena de la Montaña
+USR-00015,recurrente,San Eloy los altos
+USR-00016,recurrente,San Rosario los altos
+USR-00017,recurrente,San Mitzy de la Montaña
+USR-00018,vip,Nueva Suecia
+USR-00019,recurrente,Vieja Benin
+USR-00020,recurrente,Nueva Letonia
+USR-00021,nuevo,San Eugenia los altos
+USR-00022,nuevo,San Jerónimo los bajos
+USR-00023,recurrente,San Luis Miguel los altos
+USR-00024,vip,San Sonia de la Montaña
+USR-00025,nuevo,Nueva Costa Rica
+USR-00026,recurrente,San Caridad los bajos
+USR-00027,recurrente,Vieja Bahrein
+USR-00028,nuevo,Nueva Irán
+USR-00029,recurrente,San René de la Montaña
+USR-00030,vip,Vieja Eslovenia
+USR-00031,recurrente,San Citlali los altos
+USR-00032,nuevo,San Hugo los bajos
+USR-00033,vip,Nueva Yemen
+USR-00034,nuevo,San Natalia los bajos
+USR-00035,vip,San Ariadna de la Montaña
+USR-00036,nuevo,Vieja Bosnia y Herzegovina
+USR-00037,recurrente,Nueva Comoras
+USR-00038,recurrente,Vieja Rwanda
+USR-00039,nuevo,Vieja Letonia
+USR-00040,vip,San Lourdes los bajos
+USR-00041,nuevo,Nueva Tayikistán
+USR-00042,nuevo,San Socorro los bajos
+USR-00043,nuevo,Vieja Mauricio
+USR-00044,recurrente,Vieja Afganistán
+USR-00045,recurrente,San Jaqueline de la Montaña
+USR-00046,vip,Vieja Singapur
+USR-00047,nuevo,Nueva Kuwait
+USR-00048,recurrente,Nueva Saint Kitts y Nevis
+USR-00049,nuevo,San Irene de la Montaña
+USR-00050,recurrente,Vieja India
+USR-00051,vip,Nueva Filipinas
+USR-00052,recurrente,Nueva Vanuatu
+USR-00053,recurrente,San Darío los altos
+USR-00054,recurrente,Nueva Sudán del Sur
+USR-00055,vip,San María Eugenia de la Montaña
+USR-00056,recurrente,San Lourdes los altos
+USR-00057,nuevo,San Manuel los altos
+USR-00058,recurrente,Vieja Lituania
+USR-00059,nuevo,San Emilia los altos
+USR-00060,nuevo,San Gerardo de la Montaña
+USR-00061,nuevo,Nueva Israel
+USR-00062,recurrente,Nueva República Unida de Tanzanía
+USR-00063,recurrente,Nueva Bélgica
+USR-00064,nuevo,Nueva Belarús
+USR-00065,recurrente,Vieja Bélgica
+USR-00066,vip,Vieja Suriname
+USR-00067,recurrente,San Marco Antonio los altos
+USR-00068,recurrente,Vieja Finlandia
+USR-00069,nuevo,San Cristina de la Montaña
+USR-00070,vip,Nueva Sudán del Sur
+USR-00071,nuevo,San Angélica los bajos
+USR-00072,nuevo,San Georgina los altos
+USR-00073,vip,Nueva Bangladesh
+USR-00074,recurrente,San Amelia de la Montaña
+USR-00075,recurrente,Nueva Ecuador
+USR-00076,recurrente,San Homero los bajos
+USR-00077,recurrente,Vieja Mozambique
+USR-00078,nuevo,Nueva México
+USR-00079,nuevo,Nueva Sudáfrica
+USR-00080,nuevo,Nueva Zimbabwe
+USR-00081,nuevo,Nueva Madagascar
+USR-00082,vip,San Hilda de la Montaña
+USR-00083,nuevo,San Clemente de la Montaña
+USR-00084,recurrente,San Abelardo los bajos
+USR-00085,recurrente,San Eugenia los bajos
+USR-00086,recurrente,San María Teresa los altos
+USR-00087,recurrente,San Jacinto de la Montaña
+USR-00088,recurrente,San Mariano de la Montaña
+USR-00089,vip,Vieja Bahrein
+USR-00090,recurrente,Vieja Países Bajos
+USR-00091,recurrente,Nueva Palau
+USR-00092,vip,Nueva Belarús
+USR-00093,recurrente,Nueva Luxemburgo
+USR-00094,nuevo,Nueva República Federal Democrática de Nepal
+USR-00095,recurrente,Nueva Maldivas
+USR-00096,nuevo,San Ramiro de la Montaña
+USR-00097,recurrente,San Octavio los bajos
+USR-00098,vip,San Guillermo los altos
+USR-00099,recurrente,San Fabiola los bajos
+USR-00100,recurrente,Nueva Montenegro
+USR-00101,nuevo,Nueva Qatar
+USR-00102,vip,Vieja Canadá
+USR-00103,nuevo,San Darío de la Montaña
+USR-00104,nuevo,San Rufino de la Montaña
+USR-00105,nuevo,San María Cristina los altos
+USR-00106,nuevo,San Perla los altos
+USR-00107,recurrente,Vieja Suecia
+USR-00108,recurrente,Nueva Ghana
+USR-00109,nuevo,Nueva Yemen
+USR-00110,nuevo,Vieja Guinea Bissau
+USR-00111,nuevo,Vieja Eritrea
+USR-00112,recurrente,San Juana los bajos
+USR-00113,nuevo,San Camilo de la Montaña
+USR-00114,recurrente,San Rodolfo de la Montaña
+USR-00115,nuevo,Vieja Canadá
+USR-00116,nuevo,San Javier los altos
+USR-00117,recurrente,San María José los altos
+USR-00118,recurrente,San Marisol de la Montaña
+USR-00119,nuevo,Nueva Togo
+USR-00120,nuevo,Nueva Kiribati
+USR-00121,vip,Vieja Camerún
+USR-00122,nuevo,Vieja Kirguistán
+USR-00123,recurrente,Vieja Eslovaquia
+USR-00124,recurrente,Nueva Jordania
+USR-00125,nuevo,San Reina los altos
+USR-00126,recurrente,Nueva Costa Rica
+USR-00127,recurrente,Vieja Arabia Saudita
+USR-00128,recurrente,Vieja Malasia
+USR-00129,nuevo,Vieja Congo
+USR-00130,nuevo,Vieja Armenia
+USR-00131,nuevo,San Martín de la Montaña
+USR-00132,recurrente,San Anel los bajos
+USR-00133,recurrente,Nueva Arabia Saudita
+USR-00134,nuevo,Vieja Islas Marshall
+USR-00135,nuevo,San Darío los bajos
+USR-00136,vip,San Socorro los altos
+USR-00137,nuevo,San Magdalena los bajos
+USR-00138,recurrente,Nueva Georgia
+USR-00139,recurrente,Vieja Armenia
+USR-00140,nuevo,Vieja Jamaica
+USR-00141,nuevo,San Elvira los altos
+USR-00142,nuevo,Vieja República Dominicana
+USR-00143,vip,Vieja Austria
+USR-00144,nuevo,San Abel los altos
+USR-00145,nuevo,Vieja Marruecos
+USR-00146,nuevo,Vieja Senegal
+USR-00147,nuevo,San Victoria de la Montaña
+USR-00148,recurrente,San Judith los bajos
+USR-00149,nuevo,San Aldonza los bajos
+USR-00150,recurrente,San María Luisa de la Montaña
+USR-00151,recurrente,Vieja Suiza
+USR-00152,recurrente,San Zoé los altos
+USR-00153,nuevo,Vieja Luxemburgo
+USR-00154,vip,Vieja Guinea Ecuatorial
+USR-00155,recurrente,Vieja República Federal Democrática de Nepal
+USR-00156,nuevo,San Gabriela los bajos
+USR-00157,recurrente,San Yuridia de la Montaña
+USR-00158,vip,San Jonás los altos
+USR-00159,nuevo,Vieja Panamá
+USR-00160,vip,San Esteban de la Montaña
+USR-00161,recurrente,San Mauricio de la Montaña
+USR-00162,recurrente,Nueva Austria
+USR-00163,vip,Vieja Santa Lucía
+USR-00164,recurrente,Vieja Malawi
+USR-00165,recurrente,Vieja Nueva Zelandia
+USR-00166,nuevo,San Omar de la Montaña
+USR-00167,recurrente,Nueva Mali
+USR-00168,recurrente,Nueva Trinidad y Tabago
+USR-00169,nuevo,San Bruno los altos
+USR-00170,recurrente,Nueva Mongolia
+USR-00171,nuevo,Vieja Suiza
+USR-00172,nuevo,San Esparta los altos
+USR-00173,nuevo,San María Elena los bajos
+USR-00174,nuevo,Vieja Mónaco
+USR-00175,nuevo,San Oswaldo los altos
+USR-00176,nuevo,San Lilia los bajos
+USR-00177,recurrente,Vieja Mauritania
+USR-00178,recurrente,Vieja Fiji
+USR-00179,recurrente,San Amalia los bajos
+USR-00180,nuevo,Nueva Colombia
+USR-00181,vip,Vieja Tonga
+USR-00182,recurrente,Nueva Barbados
+USR-00183,nuevo,San Cristina los bajos
+USR-00184,nuevo,San Débora de la Montaña
+USR-00185,recurrente,Vieja Liberia
+USR-00186,nuevo,Vieja Nicaragua
+USR-00187,recurrente,Vieja Honduras
+USR-00188,vip,San Diana los altos
+USR-00189,nuevo,Vieja Estados Unidos de América
+USR-00190,nuevo,San Elvira los bajos
+USR-00191,vip,Vieja Israel
+USR-00192,recurrente,San Jesús los bajos
+USR-00193,nuevo,Nueva Libia
+USR-00194,vip,Nueva Somalia
+USR-00195,vip,San Héctor los bajos
+USR-00196,recurrente,Nueva Georgia
+USR-00197,recurrente,San Aldonza de la Montaña
+USR-00198,nuevo,San Aldonza los bajos
+USR-00199,nuevo,San Rodrigo los bajos
+USR-00200,recurrente,San Emiliano los bajos
+USR-00201,nuevo,Nueva Japón
+USR-00202,recurrente,Nueva Sudáfrica
+USR-00203,recurrente,Nueva Francia
+USR-00204,nuevo,Nueva Senegal
+USR-00205,recurrente,Nueva Camerún
+USR-00206,nuevo,San Wendolin de la Montaña
+USR-00207,vip,Vieja Túnez
+USR-00208,nuevo,San Barbara de la Montaña
+USR-00209,recurrente,Nueva Indonesia
+USR-00210,recurrente,Nueva Indonesia
+USR-00211,recurrente,San Clara los altos
+USR-00212,recurrente,Nueva Rumania
+USR-00213,recurrente,Nueva Trinidad y Tabago
+USR-00214,recurrente,San Olga de la Montaña
+USR-00215,recurrente,Vieja Portugal
+USR-00216,vip,San Verónica los bajos
+USR-00217,recurrente,Vieja Andorra
+USR-00218,recurrente,San Irene de la Montaña
+USR-00219,nuevo,San Ariadna los altos
+USR-00220,recurrente,San Iván los bajos
+USR-00221,recurrente,Vieja Santo Tomé y Príncipe
+USR-00222,recurrente,San Gabriela los bajos
+USR-00223,nuevo,San Aida de la Montaña
+USR-00224,vip,Vieja Mónaco
+USR-00225,recurrente,Vieja República Democrática del Congo
+USR-00226,recurrente,San Amanda de la Montaña
+USR-00227,nuevo,San Alejandra de la Montaña
+USR-00228,vip,San Manuel los bajos
+USR-00229,nuevo,San Ana los bajos
+USR-00230,nuevo,San María Teresa de la Montaña
+USR-00231,vip,Nueva Filipinas
+USR-00232,vip,San Irene los altos
+USR-00233,nuevo,Vieja Sri Lanka
+USR-00234,recurrente,San Estela de la Montaña
+USR-00235,recurrente,Vieja Estados Unidos de América
+USR-00236,vip,San Omar los bajos
+USR-00237,recurrente,San Guadalupe los altos
+USR-00238,recurrente,San Dulce María los altos
+USR-00239,recurrente,San Ángela los altos
+USR-00240,recurrente,San Reynaldo los bajos
+USR-00241,recurrente,San Miguel de la Montaña
+USR-00242,recurrente,Vieja Cabo Verde
+USR-00243,nuevo,Nueva España
+USR-00244,vip,San Rodolfo los altos
+USR-00245,vip,San Felipe de la Montaña
+USR-00246,recurrente,San Mauro los bajos
+USR-00247,nuevo,Vieja Andorra
+USR-00248,nuevo,Vieja Austria
+USR-00249,recurrente,Vieja Trinidad y Tabago
+USR-00250,nuevo,Vieja Brunei Darussalam
+USR-00251,vip,Vieja Namibia
+USR-00252,recurrente,San Esmeralda los bajos
+USR-00253,recurrente,Nueva Gabón
+USR-00254,vip,San Gabino de la Montaña
+USR-00255,recurrente,San Irma de la Montaña
+USR-00256,nuevo,Nueva Colombia
+USR-00257,recurrente,San Enrique de la Montaña
+USR-00258,recurrente,Vieja San Marino
+USR-00259,recurrente,Vieja Mónaco
+USR-00260,recurrente,San Teodoro los altos
+USR-00261,vip,San Vicente los altos
+USR-00262,recurrente,Nueva Eslovaquia
+USR-00263,nuevo,Vieja Suecia
+USR-00264,recurrente,Nueva Filipinas
+USR-00265,recurrente,Nueva Congo
+USR-00266,nuevo,Vieja Mónaco
+USR-00267,nuevo,San Serafín de la Montaña
+USR-00268,recurrente,Vieja Turkmenistán
+USR-00269,nuevo,San Eugenia de la Montaña
+USR-00270,vip,Vieja Serbia
+USR-00271,nuevo,Vieja Burundi
+USR-00272,nuevo,Nueva Granada
+USR-00273,recurrente,Nueva Bangladesh
+USR-00274,vip,Vieja Rwanda
+USR-00275,nuevo,San Emilia de la Montaña
+USR-00276,nuevo,San Uriel los altos
+USR-00277,nuevo,San Ricardo los altos
+USR-00278,recurrente,San Emilia de la Montaña
+USR-00279,recurrente,Vieja Venezuela
+USR-00280,nuevo,San Pamela los bajos
+USR-00281,nuevo,Nueva Etiopía
+USR-00282,recurrente,Vieja República Dominicana
+USR-00283,vip,Nueva Namibia
+USR-00284,recurrente,San Rodrigo de la Montaña
+USR-00285,recurrente,San Sara los bajos
+USR-00286,nuevo,Vieja Japón
+USR-00287,nuevo,San Alta  Gracia los bajos
+USR-00288,nuevo,Nueva Islas Marshall
+USR-00289,recurrente,San Isabela los bajos
+USR-00290,vip,San María Eugenia de la Montaña
+USR-00291,vip,San Ernesto los bajos
+USR-00292,vip,San Aida de la Montaña
+USR-00293,vip,San Laura de la Montaña
+USR-00294,vip,San Daniela de la Montaña
+USR-00295,nuevo,Vieja Senegal
+USR-00296,nuevo,San Rosalia los bajos
+USR-00297,nuevo,Nueva Granada
+USR-00298,recurrente,Vieja Mauritania
+USR-00299,nuevo,San Germán de la Montaña
+USR-00300,recurrente,Nueva Indonesia
+USR-00301,recurrente,Vieja Bosnia y Herzegovina
+USR-00302,recurrente,Nueva Mozambique
+USR-00303,nuevo,Nueva Omán
+USR-00304,nuevo,San Julia los altos
+USR-00305,nuevo,San Débora los bajos
+USR-00306,vip,San Omar los bajos
+USR-00307,recurrente,Vieja Ecuador
+USR-00308,recurrente,Nueva Guatemala
+USR-00309,nuevo,San Ana los altos
+USR-00310,recurrente,San Abelardo los bajos
+USR-00311,recurrente,San Natividad los altos
+USR-00312,recurrente,San Isaac los bajos
+USR-00313,recurrente,San Ana María los bajos
+USR-00314,nuevo,San Eva los bajos
+USR-00315,vip,Nueva República Democrática Popular Lao
+USR-00316,nuevo,San Miguel Ángel los bajos
+USR-00317,vip,Vieja Yemen
+USR-00318,nuevo,San Carla los bajos
+USR-00319,nuevo,Vieja Armenia
+USR-00320,recurrente,Vieja Brasil
+USR-00321,nuevo,San Felipe los altos
+USR-00322,recurrente,San Aldo los altos
+USR-00323,recurrente,Vieja Sudán
+USR-00324,nuevo,Nueva Namibia
+USR-00325,recurrente,San Amelia los altos
+USR-00326,vip,San Susana de la Montaña
+USR-00327,vip,San Yuridia los altos
+USR-00328,nuevo,San Abril los altos
+USR-00329,recurrente,San María de la Montaña
+USR-00330,nuevo,Nueva Seychelles
+USR-00331,nuevo,San Mauro los altos
+USR-00332,nuevo,Vieja Brasil
+USR-00333,vip,Vieja Côte d'Ivoire
+USR-00334,vip,San Andrés de la Montaña
+USR-00335,recurrente,San César los bajos
+USR-00336,recurrente,San Bianca los bajos
+USR-00337,recurrente,Nueva Polonia
+USR-00338,recurrente,San Martha los altos
+USR-00339,recurrente,Nueva Cuba
+USR-00340,recurrente,Vieja San Vicente y las Granadinas
+USR-00341,nuevo,Vieja República Popular Democrática de Corea
+USR-00342,nuevo,Nueva Mozambique
+USR-00343,vip,San Florencia los bajos
+USR-00344,recurrente,Vieja Guinea Ecuatorial
+USR-00345,vip,Nueva México
+USR-00346,nuevo,San Natividad los bajos
+USR-00347,recurrente,San Pascual los bajos
+USR-00348,nuevo,San Leonardo los bajos
+USR-00349,nuevo,San Fidel de la Montaña
+USR-00350,nuevo,San Micaela los bajos
+USR-00351,nuevo,San Silvano de la Montaña
+USR-00352,vip,San Roberto de la Montaña
+USR-00353,nuevo,Vieja Guinea Ecuatorial
+USR-00354,recurrente,Vieja Estados Unidos de América
+USR-00355,recurrente,Vieja Tailandia
+USR-00356,recurrente,Nueva Serbia
+USR-00357,recurrente,Vieja Mauritania
+USR-00358,nuevo,Vieja Vanuatu
+USR-00359,vip,Nueva Haití
+USR-00360,recurrente,San Débora de la Montaña
+USR-00361,recurrente,Nueva Reino Unido de Gran Bretaña e Irlanda del Norte
+USR-00362,recurrente,San Lucía los altos
+USR-00363,nuevo,San Jesús los bajos
+USR-00364,vip,San Silvano los altos
+USR-00365,nuevo,San Gabino los bajos
+USR-00366,nuevo,Nueva Estonia
+USR-00367,nuevo,San Mariana los bajos
+USR-00368,recurrente,Vieja Andorra
+USR-00369,recurrente,San Magdalena de la Montaña
+USR-00370,recurrente,San Barbara los altos
+USR-00371,recurrente,San Natalia los bajos
+USR-00372,nuevo,San Flavio los altos
+USR-00373,vip,Vieja Arabia Saudita
+USR-00374,recurrente,San Paulina de la Montaña
+USR-00375,recurrente,Vieja Túnez
+USR-00376,nuevo,San Susana los bajos
+USR-00377,vip,Nueva Austria
+USR-00378,nuevo,Vieja Nueva Zelandia
+USR-00379,nuevo,Nueva Fiji
+USR-00380,recurrente,Vieja Mongolia
+USR-00381,nuevo,San Yeni los altos
+USR-00382,nuevo,San Natividad los altos
+USR-00383,recurrente,Vieja Sudán
+USR-00384,recurrente,Vieja Santo Tomé y Príncipe
+USR-00385,vip,San Rolando de la Montaña
+USR-00386,nuevo,San Mariano los bajos
+USR-00387,recurrente,San Modesto los bajos
+USR-00388,recurrente,Vieja República Árabe Siria
+USR-00389,recurrente,San Cornelio los bajos
+USR-00390,recurrente,San Juan de la Montaña
+USR-00391,recurrente,San Espartaco los altos
+USR-00392,vip,Nueva Azerbaiyán
+USR-00393,nuevo,San Omar de la Montaña
+USR-00394,nuevo,Nueva República Checa
+USR-00395,recurrente,Nueva Federación de Rusia
+USR-00396,recurrente,San Ignacio los altos
+USR-00397,nuevo,Vieja Chipre
+USR-00398,recurrente,Vieja Cuba
+USR-00399,vip,Nueva Canadá
+USR-00400,recurrente,Vieja Fiji
+USR-00401,vip,San Alejandro de la Montaña
+USR-00402,recurrente,San Camilo de la Montaña
+USR-00403,recurrente,San Lorena de la Montaña
+USR-00404,nuevo,Vieja Micronesia
+USR-00405,vip,San Karla los altos
+USR-00406,recurrente,Vieja Países Bajos
+USR-00407,recurrente,Nueva Uzbekistán
+USR-00408,recurrente,San Fabiola los altos
+USR-00409,recurrente,Nueva Nicaragua
+USR-00410,recurrente,San Elena los altos
+USR-00411,recurrente,Vieja Tuvalu
+USR-00412,vip,San Diego de la Montaña
+USR-00413,recurrente,San Patricia de la Montaña
+USR-00414,recurrente,Nueva Guatemala
+USR-00415,nuevo,San Carla los altos
+USR-00416,recurrente,San Eugenia los altos
+USR-00417,recurrente,San Federico los altos
+USR-00418,nuevo,Nueva Marruecos
+USR-00419,nuevo,San Mauro los bajos
+USR-00420,recurrente,San Eugenia los bajos
+USR-00421,recurrente,San Eugenio los bajos
+USR-00422,recurrente,San Zeferino los altos
+USR-00423,nuevo,San Bianca de la Montaña
+USR-00424,nuevo,San Daniel de la Montaña
+USR-00425,nuevo,Nueva Marruecos
+USR-00426,recurrente,Vieja Canadá
+USR-00427,vip,Vieja Suriname
+USR-00428,nuevo,Vieja Jordania
+USR-00429,recurrente,San Camilo los bajos
+USR-00430,nuevo,San Ángela de la Montaña
+USR-00431,nuevo,Nueva Sudán del Sur
+USR-00432,nuevo,San Mateo de la Montaña
+USR-00433,nuevo,San María Teresa los bajos
+USR-00434,recurrente,Vieja República Democrática Popular Lao
+USR-00435,vip,Vieja República de Macedonia del Norte
+USR-00436,nuevo,Vieja Argelia
+USR-00437,recurrente,Vieja Túnez
+USR-00438,recurrente,San Amelia los bajos
+USR-00439,vip,Nueva China
+USR-00440,recurrente,San Darío de la Montaña
+USR-00441,nuevo,Nueva Zambia
+USR-00442,recurrente,Vieja Maldivas
+USR-00443,nuevo,San Ana de la Montaña
+USR-00444,vip,San Zacarías los altos
+USR-00445,recurrente,San Mayte los altos
+USR-00446,recurrente,Nueva Comoras
+USR-00447,nuevo,Nueva Swazilandia
+USR-00448,recurrente,Vieja México
+USR-00449,vip,San Indira los altos
+USR-00450,recurrente,San Débora los bajos
+USR-00451,recurrente,Nueva Jamaica
+USR-00452,vip,San Francisco los bajos
+USR-00453,vip,San Lorena los altos
+USR-00454,nuevo,San Bernabé de la Montaña
+USR-00455,recurrente,San Ofelia de la Montaña
+USR-00456,recurrente,Nueva Hungría
+USR-00457,recurrente,Nueva Gambia
+USR-00458,nuevo,San Aldonza de la Montaña
+USR-00459,nuevo,Vieja Zambia
+USR-00460,vip,San Jos de la Montaña
+USR-00461,vip,San Luisa los altos
+USR-00462,recurrente,Vieja Bélgica
+USR-00463,vip,San Benito los bajos
+USR-00464,recurrente,Vieja Belice
+USR-00465,recurrente,San Miriam los bajos
+USR-00466,recurrente,San Silvia los bajos
+USR-00467,recurrente,San Gabino los bajos
+USR-00468,recurrente,Vieja Croacia
+USR-00469,nuevo,San Ariadna de la Montaña
+USR-00470,recurrente,San Fidel de la Montaña
+USR-00471,nuevo,San Nayeli los bajos
+USR-00472,nuevo,Vieja Indonesia
+USR-00473,recurrente,San Martín los bajos
+USR-00474,recurrente,Nueva Palau
+USR-00475,nuevo,Nueva Japón
+USR-00476,recurrente,San Soledad de la Montaña
+USR-00477,vip,Nueva Chipre
+USR-00478,nuevo,San Leonardo de la Montaña
+USR-00479,nuevo,Nueva Dinamarca
+USR-00480,nuevo,San Frida los altos
+USR-00481,recurrente,San Martha los altos
+USR-00482,recurrente,San Rosario los bajos
+USR-00483,nuevo,Vieja Belarús
+USR-00484,recurrente,San Esparta los altos
+USR-00485,nuevo,San Roberto los altos
+USR-00486,recurrente,Vieja Pakistán
+USR-00487,vip,Vieja Mozambique
+USR-00488,nuevo,San Augusto de la Montaña
+USR-00489,nuevo,San Salvador de la Montaña
+USR-00490,recurrente,Vieja Mozambique
+USR-00491,recurrente,Vieja República Democrática Popular Lao
+USR-00492,vip,Vieja Samoa
+USR-00493,vip,San Jaqueline de la Montaña
+USR-00494,nuevo,Vieja Brunei Darussalam
+USR-00495,nuevo,San Enrique los altos
+USR-00496,recurrente,Nueva Francia
+USR-00497,nuevo,San Emilia los altos
+USR-00498,vip,Vieja Kuwait
+USR-00499,recurrente,San Carolina los bajos
+USR-00500,nuevo,San Ofelia de la Montaña
+USR-00501,recurrente,San Cristobal los bajos
+USR-00502,nuevo,Vieja Guinea Bissau
+USR-00503,recurrente,San Úrsula los altos
+USR-00504,recurrente,Vieja Benin
+USR-00505,recurrente,Vieja Indonesia
+USR-00506,recurrente,San Gregorio los altos
+USR-00507,recurrente,Vieja República de Macedonia del Norte
+USR-00508,vip,San Sofía los bajos
+USR-00509,vip,Nueva Sri Lanka
+USR-00510,recurrente,San Julia los bajos
+USR-00511,nuevo,Vieja Indonesia
+USR-00512,recurrente,Nueva Italia
+USR-00513,vip,San Juan Carlos de la Montaña
+USR-00514,nuevo,Nueva Belice
+USR-00515,recurrente,San Felipe los altos
+USR-00516,recurrente,Vieja San Vicente y las Granadinas
+USR-00517,nuevo,Vieja Comoras
+USR-00518,recurrente,Nueva Tonga
+USR-00519,recurrente,Vieja Austria
+USR-00520,recurrente,San Asunción los altos
+USR-00521,recurrente,Vieja Santa Lucía
+USR-00522,recurrente,San Estela de la Montaña
+USR-00523,recurrente,Vieja Namibia
+USR-00524,nuevo,Vieja Tailandia
+USR-00525,recurrente,San Francisca los bajos
+USR-00526,recurrente,San Josefina los altos
+USR-00527,recurrente,San Javier de la Montaña
+USR-00528,vip,Vieja Bahamas
+USR-00529,nuevo,San Berta los altos
+USR-00530,vip,Nueva Guinea Bissau
+USR-00531,nuevo,Nueva Grecia
+USR-00532,nuevo,San Karla de la Montaña
+USR-00533,recurrente,San Espartaco de la Montaña
+USR-00534,nuevo,San Andrea de la Montaña
+USR-00535,nuevo,San Carlos los bajos
+USR-00536,nuevo,San Modesto los bajos
+USR-00537,recurrente,Vieja Estonia
+USR-00538,recurrente,Vieja Brasil
+USR-00539,nuevo,San Humberto de la Montaña
+USR-00540,recurrente,Vieja Namibia
+USR-00541,recurrente,Vieja Micronesia
+USR-00542,nuevo,Nueva Angola
+USR-00543,nuevo,San Marcos de la Montaña
+USR-00544,vip,San Francisco los bajos
+USR-00545,recurrente,Vieja Camboya
+USR-00546,recurrente,Nueva Maldivas
+USR-00547,recurrente,San Cristian de la Montaña
+USR-00548,nuevo,San Norma los altos
+USR-00549,recurrente,Nueva Ucrania
+USR-00550,recurrente,Vieja Malta
+USR-00551,nuevo,Vieja Filipinas
+USR-00552,recurrente,San José Manuél los altos
+USR-00553,recurrente,Vieja Belarús
+USR-00554,recurrente,Vieja Namibia
+USR-00555,recurrente,Vieja Kuwait
+USR-00556,recurrente,San Alejandro los bajos
+USR-00557,nuevo,Vieja Filipinas
+USR-00558,nuevo,Vieja Chad
+USR-00559,recurrente,Vieja República Árabe Siria
+USR-00560,nuevo,San Sofía de la Montaña
+USR-00561,nuevo,San Hermelinda los altos
+USR-00562,nuevo,Nueva Barbados
+USR-00563,nuevo,San Arturo los bajos
+USR-00564,recurrente,Nueva Emiratos Árabes Unidos
+USR-00565,recurrente,Vieja Indonesia
+USR-00566,vip,San María Cristina los bajos
+USR-00567,nuevo,San Arturo los altos
+USR-00568,recurrente,Vieja Kazajstán
+USR-00569,recurrente,Vieja Grecia
+USR-00570,recurrente,Vieja Mauricio
+USR-00571,vip,San Esmeralda los bajos
+USR-00572,vip,San José Manuél los bajos
+USR-00573,vip,San Barbara los altos
+USR-00574,nuevo,San Emilio los altos
+USR-00575,nuevo,San Eloy los bajos
+USR-00576,recurrente,Vieja Irlanda
+USR-00577,nuevo,Nueva Islandia
+USR-00578,recurrente,San Vicente los bajos
+USR-00579,recurrente,San Joaquín los altos
+USR-00580,recurrente,San Anel los bajos
+USR-00581,recurrente,Vieja Santo Tomé y Príncipe
+USR-00582,recurrente,San Roberto los altos
+USR-00583,nuevo,Nueva Suriname
+USR-00584,nuevo,San Asunción los altos
+USR-00585,recurrente,Nueva China
+USR-00586,recurrente,San Armando de la Montaña
+USR-00587,nuevo,Nueva Sri Lanka
+USR-00588,recurrente,San Ariadna los bajos
+USR-00589,recurrente,Nueva Tailandia
+USR-00590,recurrente,San Beatriz los bajos
+USR-00591,recurrente,San Elias los altos
+USR-00592,recurrente,Vieja Liechtenstein
+USR-00593,nuevo,San Susana los bajos
+USR-00594,recurrente,Nueva Arabia Saudita
+USR-00595,nuevo,Vieja Papua Nueva Guinea
+USR-00596,recurrente,San Marisol de la Montaña
+USR-00597,recurrente,San Ramiro los altos
+USR-00598,nuevo,San Marco Antonio los altos
+USR-00599,nuevo,San Irma de la Montaña
+USR-00600,nuevo,Nueva Bélgica
+USR-00601,vip,San Jorge Luis los altos
+USR-00602,recurrente,San Eric los altos
+USR-00603,nuevo,San Virginia los bajos
+USR-00604,vip,Vieja Honduras
+USR-00605,recurrente,Nueva Kenya
+USR-00606,recurrente,Nueva Emiratos Árabes Unidos
+USR-00607,vip,Nueva Nueva Zelandia
+USR-00608,nuevo,Vieja República Checa
+USR-00609,nuevo,San Georgina los altos
+USR-00610,recurrente,Nueva Barbados
+USR-00611,nuevo,San Clara los altos
+USR-00612,recurrente,San Lorena los bajos
+USR-00613,nuevo,San Miriam de la Montaña
+USR-00614,nuevo,Vieja Somalia
+USR-00615,nuevo,Vieja Myanmar
+USR-00616,recurrente,San Gonzalo los altos
+USR-00617,nuevo,Nueva Marruecos
+USR-00618,nuevo,Nueva Papua Nueva Guinea
+USR-00619,vip,Vieja Côte d'Ivoire
+USR-00620,nuevo,Vieja Turquía
+USR-00621,recurrente,Vieja Papua Nueva Guinea
+USR-00622,nuevo,San Eloy los bajos
+USR-00623,recurrente,Vieja Camerún
+USR-00624,nuevo,San Pilar los altos
+USR-00625,recurrente,Nueva Rumania
+USR-00626,nuevo,Nueva Sudán del Sur
+USR-00627,vip,San Marisol de la Montaña
+USR-00628,vip,Nueva Austria
+USR-00629,nuevo,San Tania de la Montaña
+USR-00630,nuevo,San Rebeca los altos
+USR-00631,nuevo,Vieja Serbia
+USR-00632,recurrente,San Socorro los bajos
+USR-00633,nuevo,San Óscar los altos
+USR-00634,vip,San Teodoro los bajos
+USR-00635,recurrente,Nueva Congo
+USR-00636,recurrente,San Débora los bajos
+USR-00637,recurrente,San Lucas los bajos
+USR-00638,vip,Vieja Ucrania
+USR-00639,nuevo,San Ana María los bajos
+USR-00640,recurrente,Vieja Panamá
+USR-00641,nuevo,Vieja Filipinas
+USR-00642,vip,San Germán los bajos
+USR-00643,recurrente,San Oswaldo de la Montaña
+USR-00644,recurrente,Nueva Guyana
+USR-00645,nuevo,San Raquel los bajos
+USR-00646,vip,Nueva Islandia
+USR-00647,recurrente,San Juan de la Montaña
+USR-00648,recurrente,San Laura los bajos
+USR-00649,vip,San Víctor los bajos
+USR-00650,recurrente,Nueva Libia
+USR-00651,recurrente,San Óliver de la Montaña
+USR-00652,recurrente,San Bernardo de la Montaña
+USR-00653,nuevo,San Isabela los altos
+USR-00654,nuevo,San Salvador los altos
+USR-00655,nuevo,Nueva Marruecos
+USR-00656,nuevo,Vieja Uzbekistán
+USR-00657,vip,San Conchita los bajos
+USR-00658,recurrente,Vieja Bahamas
+USR-00659,recurrente,Vieja República Checa
+USR-00660,recurrente,San Diego los bajos
+USR-00661,recurrente,San María Eugenia los bajos
+USR-00662,recurrente,Nueva Botswana
+USR-00663,vip,San Bianca los bajos
+USR-00664,vip,San Hugo de la Montaña
+USR-00665,recurrente,San Jaqueline de la Montaña
+USR-00666,nuevo,Nueva Chile
+USR-00667,recurrente,San Guadalupe los altos
+USR-00668,recurrente,San Isaac los altos
+USR-00669,recurrente,Vieja Santa Lucía
+USR-00670,recurrente,San Jerónimo los bajos
+USR-00671,recurrente,San Noelia los bajos
+USR-00672,nuevo,San Marisol los bajos
+USR-00673,nuevo,San Alejandro los bajos
+USR-00674,recurrente,San Yolanda de la Montaña
+USR-00675,nuevo,San Nancy los bajos
+USR-00676,nuevo,Vieja Ghana
+USR-00677,recurrente,Nueva República Popular Democrática de Corea
+USR-00678,recurrente,San Jorge los altos
+USR-00679,nuevo,San Ignacio los altos
+USR-00680,recurrente,Nueva República Democrática Popular Lao
+USR-00681,recurrente,Nueva Angola
+USR-00682,nuevo,San Zeferino los bajos
+USR-00683,recurrente,Vieja Togo
+USR-00684,vip,Vieja Países Bajos
+USR-00685,recurrente,San Cornelio los altos
+USR-00686,recurrente,Nueva República de Macedonia del Norte
+USR-00687,nuevo,San Victoria los bajos
+USR-00688,vip,San Zeferino de la Montaña
+USR-00689,recurrente,San Luisa los bajos
+USR-00690,vip,San Zoé los altos
+USR-00691,recurrente,San Paulina los bajos
+USR-00692,nuevo,Nueva Guinea
+USR-00693,nuevo,San Mauricio los bajos
+USR-00694,recurrente,San Luis Manuel los altos
+USR-00695,recurrente,San Abril los bajos
+USR-00696,nuevo,San Marisela los altos
+USR-00697,recurrente,San Samuel de la Montaña
+USR-00698,vip,San Citlali los bajos
+USR-00699,recurrente,Vieja Australia
+USR-00700,recurrente,San Eloy los bajos
+USR-00701,nuevo,San Trinidad los bajos
+USR-00702,recurrente,San Marco Antonio de la Montaña
+USR-00703,nuevo,San Marisol los altos
+USR-00704,vip,San Hernán de la Montaña
+USR-00705,recurrente,Nueva Azerbaiyán
+USR-00706,recurrente,Nueva Bahamas
+USR-00707,nuevo,Vieja Islas Marshall
+USR-00708,nuevo,San Felipe los altos
+USR-00709,recurrente,Nueva República Centroafricana
+USR-00710,recurrente,Vieja Sudán
+USR-00711,recurrente,San Helena los altos
+USR-00712,vip,Vieja Irlanda
+USR-00713,vip,San Soledad de la Montaña
+USR-00714,vip,Nueva Portugal
+USR-00715,nuevo,Nueva Malawi
+USR-00716,recurrente,Nueva Liechtenstein
+USR-00717,vip,San José Manuél los altos
+USR-00718,recurrente,San Augusto de la Montaña
+USR-00719,nuevo,San Mayte los altos
+USR-00720,recurrente,Vieja Guinea Bissau
+USR-00721,recurrente,San Socorro los altos
+USR-00722,recurrente,San Gustavo los altos
+USR-00723,vip,San Ricardo de la Montaña
+USR-00724,recurrente,Vieja Costa Rica
+USR-00725,recurrente,San Sonia los bajos
+USR-00726,recurrente,Nueva Venezuela
+USR-00727,recurrente,San Silvano los altos
+USR-00728,nuevo,Nueva Santa Lucía
+USR-00729,recurrente,San Elena los altos
+USR-00730,recurrente,San Eric los bajos
+USR-00731,nuevo,Nueva Chile
+USR-00732,nuevo,San Aida de la Montaña
+USR-00733,vip,Vieja Líbano
+USR-00734,nuevo,Vieja Zimbabwe
+USR-00735,recurrente,San Alicia los bajos
+USR-00736,recurrente,Vieja Sudán
+USR-00737,recurrente,San Modesto de la Montaña
+USR-00738,nuevo,Vieja India
+USR-00739,recurrente,Vieja Timor-Leste
+USR-00740,recurrente,San Genaro los altos
+USR-00741,recurrente,San Barbara los altos
+USR-00742,nuevo,Nueva Chad
+USR-00743,recurrente,San Iván los bajos
+USR-00744,recurrente,San Débora los altos
+USR-00745,nuevo,San Marcela los altos
+USR-00746,nuevo,Nueva Tayikistán
+USR-00747,nuevo,Vieja Polonia
+USR-00748,nuevo,San Elias los altos
+USR-00749,nuevo,Nueva República Centroafricana
+USR-00750,vip,Nueva Côte d'Ivoire
+USR-00751,recurrente,San Lilia los bajos
+USR-00752,recurrente,Nueva Ucrania
+USR-00753,vip,San Espartaco los altos
+USR-00754,nuevo,San César los bajos
+USR-00755,recurrente,Vieja Mongolia
+USR-00756,vip,Vieja Swazilandia
+USR-00757,recurrente,San Alonso los bajos
+USR-00758,recurrente,San Abelardo los altos
+USR-00759,recurrente,Nueva Austria
+USR-00760,nuevo,San Ana María los altos
+USR-00761,recurrente,Nueva Belarús
+USR-00762,vip,San Antonio los bajos
+USR-00763,vip,San José Eduardo de la Montaña
+USR-00764,nuevo,San Bianca los bajos
+USR-00765,recurrente,San Camila los bajos
+USR-00766,nuevo,Nueva Sudán
+USR-00767,vip,San Genaro de la Montaña
+USR-00768,nuevo,San Lourdes de la Montaña
+USR-00769,vip,Nueva Antigua y Barbuda
+USR-00770,recurrente,San Frida los altos
+USR-00771,nuevo,San Luisa los bajos
+USR-00772,nuevo,Nueva Montenegro
+USR-00773,recurrente,San Jacinto los bajos
+USR-00774,nuevo,Nueva Argentina
+USR-00775,recurrente,San Pilar de la Montaña
+USR-00776,vip,Nueva Belarús
+USR-00777,recurrente,Nueva Micronesia
+USR-00778,recurrente,Nueva Vietman
+USR-00779,recurrente,Vieja Mauritania
+USR-00780,nuevo,Nueva Bahrein
+USR-00781,vip,Vieja Federación de Rusia
+USR-00782,nuevo,San Mitzy los altos
+USR-00783,nuevo,San Nicolás los bajos
+USR-00784,nuevo,Nueva Malasia
+USR-00785,vip,San Roberto de la Montaña
+USR-00786,nuevo,Vieja República de Corea
+USR-00787,vip,San Bernardo los bajos
+USR-00788,recurrente,San Linda los bajos
+USR-00789,recurrente,San Cynthia de la Montaña
+USR-00790,vip,San Blanca de la Montaña
+USR-00791,recurrente,San Óliver de la Montaña
+USR-00792,vip,San Hugo los bajos
+USR-00793,nuevo,Vieja Malawi
+USR-00794,recurrente,Vieja Finlandia
+USR-00795,recurrente,San Lucas los bajos
+USR-00796,recurrente,Vieja Kiribati
+USR-00797,vip,Nueva Bahamas
+USR-00798,vip,San Camila los altos
+USR-00799,recurrente,Nueva Ecuador
+USR-00800,recurrente,Vieja Eslovaquia
+USR-00801,recurrente,San Uriel de la Montaña
+USR-00802,recurrente,Nueva Vietman
+USR-00803,recurrente,Vieja Finlandia
+USR-00804,recurrente,Vieja Filipinas
+USR-00805,nuevo,San Rubén los bajos
+USR-00806,nuevo,San Luz los altos
+USR-00807,recurrente,San Víctor los bajos
+USR-00808,recurrente,San Karla los bajos
+USR-00809,vip,San Federico los altos
+USR-00810,recurrente,San Adela de la Montaña
+USR-00811,nuevo,San Zeferino los bajos
+USR-00812,nuevo,Nueva Vietman
+USR-00813,nuevo,Nueva Georgia
+USR-00814,vip,San Silvano de la Montaña
+USR-00815,nuevo,Vieja Etiopía
+USR-00816,recurrente,San Mercedes de la Montaña
+USR-00817,vip,San María Eugenia los altos
+USR-00818,vip,San Porfirio los bajos
+USR-00819,nuevo,San Florencia de la Montaña
+USR-00820,nuevo,San Jonás de la Montaña
+USR-00821,nuevo,San José Luis los altos
+USR-00822,nuevo,Nueva Belice
+USR-00823,nuevo,Nueva Malasia
+USR-00824,recurrente,Nueva Belarús
+USR-00825,vip,Nueva España
+USR-00826,recurrente,San Bianca de la Montaña
+USR-00827,recurrente,San Vanesa los bajos
+USR-00828,nuevo,Nueva Portugal
+USR-00829,recurrente,San Alberto de la Montaña
+USR-00830,recurrente,San Magdalena los bajos
+USR-00831,vip,Vieja Dinamarca
+USR-00832,vip,Nueva Perú
+USR-00833,nuevo,Nueva Egipto
+USR-00834,nuevo,San Angélica los bajos
+USR-00835,nuevo,San Eloy los bajos
+USR-00836,recurrente,San Florencia los altos
+USR-00837,vip,Nueva Honduras
+USR-00838,recurrente,Nueva Bosnia y Herzegovina
+USR-00839,recurrente,San Caridad los bajos
+USR-00840,recurrente,San César los altos
+USR-00841,nuevo,Nueva Bhután
+USR-00842,nuevo,San Elvia los altos
+USR-00843,recurrente,San Martha de la Montaña
+USR-00844,recurrente,Nueva Eslovenia
+USR-00845,recurrente,San Reynaldo de la Montaña
+USR-00846,nuevo,Vieja República Árabe Siria
+USR-00847,recurrente,Nueva Irán
+USR-00848,nuevo,Nueva República Unida de Tanzanía
+USR-00849,vip,Vieja Belice
+USR-00850,nuevo,San Jerónimo los altos
+USR-00851,nuevo,Vieja Tailandia
+USR-00852,recurrente,San Carlota los altos
+USR-00853,recurrente,Nueva Países Bajos
+USR-00854,recurrente,San Carlos de la Montaña
+USR-00855,recurrente,San Miguel de la Montaña
+USR-00856,vip,San Pamela los altos
+USR-00857,recurrente,San Aldonza de la Montaña
+USR-00858,recurrente,San Estela los bajos
+USR-00859,recurrente,Vieja República Checa
+USR-00860,nuevo,San Elsa de la Montaña
+USR-00861,recurrente,San Enrique los altos
+USR-00862,nuevo,San Oswaldo los altos
+USR-00863,recurrente,Nueva Granada
+USR-00864,nuevo,Vieja Tuvalu
+USR-00865,vip,Vieja Iraq
+USR-00866,recurrente,San Fidel de la Montaña
+USR-00867,vip,Vieja México
+USR-00868,recurrente,San Reynaldo de la Montaña
+USR-00869,nuevo,Nueva Dominicana
+USR-00870,recurrente,San Estela los altos
+USR-00871,recurrente,San Felix de la Montaña
+USR-00872,recurrente,Vieja República Checa
+USR-00873,recurrente,Vieja Líbano
+USR-00874,recurrente,Vieja Malasia
+USR-00875,vip,San Enrique los altos
+USR-00876,recurrente,Nueva Timor-Leste
+USR-00877,nuevo,San Jonás de la Montaña
+USR-00878,recurrente,San Tomás los bajos
+USR-00879,recurrente,San Humberto de la Montaña
+USR-00880,vip,Vieja Guatemala
+USR-00881,recurrente,San Timoteo los bajos
+USR-00882,recurrente,Vieja Gabón
+USR-00883,recurrente,Vieja Rwanda
+USR-00884,recurrente,Vieja Bulgaria
+USR-00885,recurrente,Vieja Albania
+USR-00886,recurrente,San Alta  Gracia los altos
+USR-00887,nuevo,San Alicia los bajos
+USR-00888,recurrente,San Eloisa los altos
+USR-00889,nuevo,Vieja Irlanda
+USR-00890,nuevo,Vieja Irán
+USR-00891,recurrente,Vieja Iraq
+USR-00892,recurrente,San Sandra los bajos
+USR-00893,vip,Vieja Lesotho
+USR-00894,nuevo,San Celia los bajos
+USR-00895,nuevo,Nueva Rumania
+USR-00896,vip,Nueva Uzbekistán
+USR-00897,nuevo,San Luis Miguel los bajos
+USR-00898,nuevo,San Darío los bajos
+USR-00899,nuevo,San Homero los altos
+USR-00900,recurrente,San Óliver los bajos
+USR-00901,vip,Vieja Lesotho
+USR-00902,recurrente,Vieja Saint Kitts y Nevis
+USR-00903,recurrente,San Nancy los bajos
+USR-00904,nuevo,San María Cristina de la Montaña
+USR-00905,recurrente,San Magdalena los altos
+USR-00906,recurrente,Nueva Francia
+USR-00907,nuevo,San Joaquín los altos
+USR-00908,nuevo,Vieja Zimbabwe
+USR-00909,nuevo,San Eloisa de la Montaña
+USR-00910,nuevo,Nueva Georgia
+USR-00911,recurrente,Nueva Micronesia
+USR-00912,recurrente,San Cecilia los bajos
+USR-00913,nuevo,Vieja Arabia Saudita
+USR-00914,recurrente,San Fernando los bajos
+USR-00915,recurrente,San Enrique de la Montaña
+USR-00916,recurrente,Vieja Indonesia
+USR-00917,recurrente,San Eva de la Montaña
+USR-00918,recurrente,San Andrea los bajos
+USR-00919,recurrente,Vieja Uganda
+USR-00920,nuevo,San Adela de la Montaña
+USR-00921,recurrente,San Benjamín los altos
+USR-00922,nuevo,Nueva Italia
+USR-00923,recurrente,Nueva Vietman
+USR-00924,recurrente,Nueva República Checa
+USR-00925,nuevo,Vieja República de Macedonia del Norte
+USR-00926,recurrente,San Francisca de la Montaña
+USR-00927,nuevo,San Ruby de la Montaña
+USR-00928,nuevo,Vieja Liechtenstein
+USR-00929,nuevo,Nueva Mónaco
+USR-00930,recurrente,San Catalina de la Montaña
+USR-00931,nuevo,Nueva Guinea
+USR-00932,recurrente,Nueva Qatar
+USR-00933,nuevo,Vieja Islandia
+USR-00934,recurrente,Vieja Burundi
+USR-00935,vip,San Yeni los bajos
+USR-00936,recurrente,San Norma los bajos
+USR-00937,recurrente,San Natividad de la Montaña
+USR-00938,vip,San Ángela los bajos
+USR-00939,vip,Vieja Santo Tomé y Príncipe
+USR-00940,recurrente,Nueva Irán
+USR-00941,vip,Nueva India
+USR-00942,vip,Nueva Kuwait
+USR-00943,recurrente,Vieja Maldivas
+USR-00944,recurrente,Vieja Mali
+USR-00945,nuevo,Vieja Sierra Leona
+USR-00946,nuevo,Nueva Noruega
+USR-00947,recurrente,San Homero de la Montaña
+USR-00948,recurrente,San Estela los altos
+USR-00949,recurrente,Vieja Alemania
+USR-00950,recurrente,San Héctor de la Montaña
+USR-00951,recurrente,San Marisol los altos
+USR-00952,recurrente,San Cynthia los altos
+USR-00953,nuevo,San Débora los altos
+USR-00954,nuevo,San Irene de la Montaña
+USR-00955,recurrente,Nueva Estados Unidos de América
+USR-00956,recurrente,San Antonio los bajos
+USR-00957,vip,Vieja Croacia
+USR-00958,vip,San Martha los altos
+USR-00959,vip,San María Eugenia los altos
+USR-00960,nuevo,Nueva Granada
+USR-00961,recurrente,San María de la Montaña
+USR-00962,nuevo,San María del Carmen de la Montaña
+USR-00963,recurrente,San Felix los altos
+USR-00964,vip,Vieja Argentina
+USR-00965,nuevo,San Ramón los bajos
+USR-00966,recurrente,Vieja Cabo Verde
+USR-00967,nuevo,Nueva Venezuela
+USR-00968,nuevo,San Paulina los altos
+USR-00969,nuevo,San Jesús los altos
+USR-00970,nuevo,Nueva Eritrea
+USR-00971,vip,Vieja Portugal
+USR-00972,recurrente,San Norma los altos
+USR-00973,recurrente,Vieja Turkmenistán
+USR-00974,recurrente,San Santiago los altos
+USR-00975,nuevo,San Laura los altos
+USR-00976,nuevo,Nueva Zimbabwe
+USR-00977,recurrente,San Clemente los bajos
+USR-00978,nuevo,Nueva Francia
+USR-00979,vip,Vieja Francia
+USR-00980,nuevo,San Irene de la Montaña
+USR-00981,recurrente,San Rosario los bajos
+USR-00982,recurrente,San Esther de la Montaña
+USR-00983,nuevo,Vieja Panamá
+USR-00984,nuevo,San Barbara los bajos
+USR-00985,vip,San Aldonza los altos
+USR-00986,nuevo,Nueva Vanuatu
+USR-00987,recurrente,San Sara los altos
+USR-00988,recurrente,San Cristian los altos
+USR-00989,nuevo,San Mariano los bajos
+USR-00990,recurrente,Vieja Granada
+USR-00991,recurrente,San Rufino los bajos
+USR-00992,recurrente,Vieja Italia
+USR-00993,recurrente,Nueva Brasil
+USR-00994,nuevo,San Alejandro de la Montaña
+USR-00995,nuevo,Vieja Mongolia
+USR-00996,recurrente,Vieja Emiratos Árabes Unidos
+USR-00997,vip,Vieja Congo
+USR-00998,nuevo,San Esteban los altos
+USR-00999,nuevo,San Pascual de la Montaña

@@ -1,0 +1,170 @@
+name: "CI - Lab Nivel 3 (gobernanza: drift, rollback, explicabilidad)"
+
+# Extiende la plantilla base (.github/workflows/ci-modelo.yml). Además de
+# correr en cada PR, este workflow tiene un disparador `schedule` -- es,
+# literalmente, el "monitoreo de drift automatizado" del enunciado del
+# lab: una cadencia fija, sin que nadie lo dispare a mano, usando
+# GitHub Actions como el orquestador (sin ningún servicio de monitoreo
+# pago de por medio).
+
+# NOTA: requiere los checkouts adicionales de infra-curso-mlops y
+# caso-A-banca de abajo -- ambos salieron de este monorepo a sus
+# propios repos. El filtro de `paths` ya no puede incluir el paquete
+# banca -- vive en otro repositorio.
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "04-stack-tecnico/lab-nivel3-gobernanza/**"
+      - ".github/workflows/ci-lab-nivel3-gobernanza.yml"
+  push:
+    branches: [main]
+    paths:
+      - "04-stack-tecnico/lab-nivel3-gobernanza/**"
+  schedule:
+    # Simula el monitoreo periódico de un modelo en producción. En un
+    # caso real la cadencia la definiría el Comité de Riesgo de Modelo
+    # (ver RACI de caso-A-banca), no un valor fijo de ejemplo.
+    - cron: "0 6 * * 1" # todos los lunes 6:00 UTC
+
+defaults:
+  run:
+    working-directory: 04-stack-tecnico/lab-nivel3-gobernanza
+
+jobs:
+  test-logica-de-gobernanza:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del codigo
+        uses: actions/checkout@v4
+
+      - name: Checkout de infra-curso-mlops (stack compartido)
+        uses: actions/checkout@v4
+        with:
+          repository: <ORG>/infra-curso-mlops
+          path: infra-curso-mlops
+
+      - name: Checkout de caso-A-banca (paquete banca)
+        uses: actions/checkout@v4
+        with:
+          # DECISIÓN: esta CI corre contra una RAMA DE REFERENCIA ya
+          # resuelta, no contra el fork de cada estudiante (no hay forma
+          # de que un workflow de curso-mlops sepa cuál es "el fork de
+          # este mismo estudiante" en otro repositorio). La referencia
+          # tiene que ser caso-A-banca-solucion, no caso-A-banca-estudiante: los
+          # TODO de este caso especifican la implementación esperada con
+          # el detalle suficiente para que "implementarlo bien" y "la
+          # solución" sean la misma cosa -- una rama de referencia en el
+          # repo PÚBLICO filtraría la respuesta del ejercicio.
+          #
+          # Requiere el secreto CASO_A_BANCA_SOLUCIONES_TOKEN (un token
+          # de acceso -- fine-grained o classic con `repo` -- con
+          # permiso de LECTURA sobre caso-A-banca-solucion) creado en
+          # Settings > Secrets and variables > Actions de curso-mlops.
+          #
+          # ADVERTENCIA DE SEGURIDAD: GitHub no expone secretos a
+          # workflows disparados por `pull_request` desde un fork -- por
+          # eso este patrón es seguro SOLO si los estudiantes contribuyen
+          # vía fork + PR (el flujo recomendado). Si en cambio tienen
+          # push directo a ramas de este mismo repositorio, sí podrían
+          # ver el secreto (y con él, potencialmente exfiltrar la
+          # solución modificando este workflow) -- en ese escenario, usa
+          # un ambiente de GitHub con reviewers obligatorios para este
+          # secreto, o revoca el acceso de escritura directo.
+          repository: <ORG>/caso-A-banca-solucion
+          # (`nivel-1-semiautomatizado`: `nivel-0-manual` solo trae el notebook, no el paquete `banca`.)
+          ref: nivel-1-semiautomatizado
+          token: ${{ secrets.CASO_A_BANCA_SOLUCIONES_TOKEN }}
+          path: caso-A-banca
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias (lab + paquete banca)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r ../../infra-curso-mlops/infra/docker/requirements.txt
+          pip install -e ../../caso-A-banca/proyecto-analitico
+
+      - name: Lint (flake8)
+        run: flake8 src/ tests/ --max-line-length=100
+
+      - name: Pruebas de PSI y de la regla de rollback
+        run: pytest tests/ -v --tb=short
+
+  ciclo-de-monitoreo:
+    needs: test-logica-de-gobernanza
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del codigo
+        uses: actions/checkout@v4
+
+      - name: Checkout de infra-curso-mlops (stack compartido)
+        uses: actions/checkout@v4
+        with:
+          repository: <ORG>/infra-curso-mlops
+          path: infra-curso-mlops
+
+      - name: Checkout de caso-A-banca (paquete banca)
+        uses: actions/checkout@v4
+        with:
+          # DECISIÓN: esta CI corre contra una RAMA DE REFERENCIA ya
+          # resuelta, no contra el fork de cada estudiante (no hay forma
+          # de que un workflow de curso-mlops sepa cuál es "el fork de
+          # este mismo estudiante" en otro repositorio). La referencia
+          # tiene que ser caso-A-banca-solucion, no caso-A-banca-estudiante: los
+          # TODO de este caso especifican la implementación esperada con
+          # el detalle suficiente para que "implementarlo bien" y "la
+          # solución" sean la misma cosa -- una rama de referencia en el
+          # repo PÚBLICO filtraría la respuesta del ejercicio.
+          #
+          # Requiere el secreto CASO_A_BANCA_SOLUCIONES_TOKEN (un token
+          # de acceso -- fine-grained o classic con `repo` -- con
+          # permiso de LECTURA sobre caso-A-banca-solucion) creado en
+          # Settings > Secrets and variables > Actions de curso-mlops.
+          #
+          # ADVERTENCIA DE SEGURIDAD: GitHub no expone secretos a
+          # workflows disparados por `pull_request` desde un fork -- por
+          # eso este patrón es seguro SOLO si los estudiantes contribuyen
+          # vía fork + PR (el flujo recomendado). Si en cambio tienen
+          # push directo a ramas de este mismo repositorio, sí podrían
+          # ver el secreto (y con él, potencialmente exfiltrar la
+          # solución modificando este workflow) -- en ese escenario, usa
+          # un ambiente de GitHub con reviewers obligatorios para este
+          # secreto, o revoca el acceso de escritura directo.
+          repository: <ORG>/caso-A-banca-solucion
+          # (`nivel-1-semiautomatizado`: `nivel-0-manual` solo trae el notebook, no el paquete `banca`.)
+          ref: nivel-1-semiautomatizado
+          token: ${{ secrets.CASO_A_BANCA_SOLUCIONES_TOKEN }}
+          path: caso-A-banca
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias (lab + paquete banca)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r ../../infra-curso-mlops/infra/docker/requirements.txt
+          pip install -e ../../caso-A-banca/proyecto-analitico
+
+      - name: Ejecutar ciclo completo (drift + rollback + explicabilidad)
+        run: python -m src.monitor_y_gobernanza
+
+      - name: Publicar alertas y reporte de explicabilidad como artefactos
+        uses: actions/upload-artifact@v4
+        with:
+          name: gobernanza-nivel3-${{ github.run_id }}
+          path: |
+            04-stack-tecnico/lab-nivel3-gobernanza/alertas.jsonl
+            04-stack-tecnico/lab-nivel3-gobernanza/reportes/*.md
+          if-no-files-found: warn
+
+      # Nota pedagógica: al igual que en el lab de Nivel 2, que el ciclo
+      # detecte drift crítico o ejecute un rollback NO hace fallar este
+      # job -- son resultados válidos y esperados del monitoreo. Lo que
+      # SÍ lo haría fallar es una excepción no controlada (un bug real).

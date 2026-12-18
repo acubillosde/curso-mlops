@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# MLflow / DVC
+mlruns/
+mlartifacts/
+.dvc/cache/
+.dvc/tmp/
+
+# Datos generados localmente
+*.db
+*.sqlite3
+
+# Artefactos de modelos generados por los labs (no se versionan como archivos
+# sueltos -- justamente el anti-patron que ilustra lab-01-pipeline-manual;
+# los labs de lab-nivel1-semiautomatizado usan MLflow/DVC en su lugar)
+*.pkl
+*.joblib
+
+# Logs de auditoria y reportes generados por los labs de 04-stack-tecnico
+# (lab-nivel2-cicd y lab-nivel3-gobernanza) -- se regeneran al correr el lab.
+04-stack-tecnico/**/decisiones_promocion.jsonl
+04-stack-tecnico/**/alertas.jsonl
+04-stack-tecnico/**/reportes/*.md
+!04-stack-tecnico/**/reportes/.gitkeep
+
+# Entornos y editores
+.env
+.DS_Store
+.vscode/
+.idea/

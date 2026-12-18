@@ -1,0 +1,179 @@
+name: CI - Lab Nivel 2 (CI/CD + champion/challenger)
+
+# Extiende la plantilla base (.github/workflows/ci-modelo.yml). A
+# diferencia del lab de Nivel 1 (que solo corre pruebas de código), este
+# workflow ejecuta el ciclo completo de comparación campeón vs.
+# challenger como un gate automatizado: si el pipeline no puede decidir
+# con evidencia (o la lógica de decisión falla una prueba), el PR no pasa.
+
+# NOTA: requiere los checkouts adicionales de infra-curso-mlops y
+# caso-A-banca de abajo -- ambos salieron de este monorepo a sus
+# propios repos. El filtro de `paths` ya no puede incluir el paquete
+# banca -- vive en otro repositorio.
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "04-stack-tecnico/lab-nivel2-cicd/**"
+      - ".github/workflows/ci-lab-nivel2-cicd.yml"
+  push:
+    branches: [main]
+    paths:
+      - "04-stack-tecnico/lab-nivel2-cicd/**"
+
+defaults:
+  run:
+    working-directory: 04-stack-tecnico/lab-nivel2-cicd
+
+jobs:
+  test-decision-logic:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del codigo
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Checkout de infra-curso-mlops (stack compartido)
+        uses: actions/checkout@v4
+        with:
+          repository: <ORG>/infra-curso-mlops
+          path: infra-curso-mlops
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r ../../infra-curso-mlops/infra/docker/requirements.txt
+
+      - name: Lint (flake8)
+        run: flake8 src/ tests/ --max-line-length=100
+
+      - name: Pruebas de la regla de promoción (sin entrenar nada)
+        run: pytest tests/ -v --tb=short
+
+  ejecutar-ciclo-de-referencia:
+    # Job separado: si la lógica de decisión (arriba) falla, no tiene
+    # sentido gastar tiempo de CI entrenando modelos reales.
+    #
+    # Desde que `src/pipeline.py` lee de `curated_banca.creditos_features`
+    # en vez de un CSV propio (ver README de este lab), este job necesita
+    # una bodega Postgres real -- se levanta como service container,
+    # efímera para la vida del job, y se puebla con el mismo generador y
+    # ETL que usa cualquier desarrollador en local.
+    needs: test-decision-logic
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: dw_curso_mlops
+        ports:
+          - "5433:5432"
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      WAREHOUSE_HOST: localhost
+      WAREHOUSE_PORT: "5433"
+      WAREHOUSE_DB_NAME: dw_curso_mlops
+      DATA_STEWARD_BANCA_PASSWORD: steward_banca_ci
+      DATA_SCIENTIST_BANCA_PASSWORD: ds_banca_ci
+    steps:
+      - name: Checkout del codigo
+        uses: actions/checkout@v4
+
+      - name: Checkout de infra-curso-mlops (stack compartido)
+        uses: actions/checkout@v4
+        with:
+          repository: <ORG>/infra-curso-mlops
+          path: infra-curso-mlops
+
+      - name: Checkout de caso-A-banca (paquete banca)
+        uses: actions/checkout@v4
+        with:
+          # DECISIÓN: esta CI corre contra una RAMA DE REFERENCIA ya
+          # resuelta, no contra el fork de cada estudiante (no hay forma
+          # de que un workflow de curso-mlops sepa cuál es "el fork de
+          # este mismo estudiante" en otro repositorio). La referencia
+          # tiene que ser caso-A-banca-solucion, no caso-A-banca-estudiante: los
+          # TODO de este caso especifican la implementación esperada con
+          # el detalle suficiente para que "implementarlo bien" y "la
+          # solución" sean la misma cosa -- una rama de referencia en el
+          # repo PÚBLICO filtraría la respuesta del ejercicio.
+          #
+          # Requiere el secreto CASO_A_BANCA_SOLUCIONES_TOKEN (un token
+          # de acceso -- fine-grained o classic con `repo` -- con
+          # permiso de LECTURA sobre caso-A-banca-solucion) creado en
+          # Settings > Secrets and variables > Actions de curso-mlops.
+          #
+          # ADVERTENCIA DE SEGURIDAD: GitHub no expone secretos a
+          # workflows disparados por `pull_request` desde un fork -- por
+          # eso este patrón es seguro SOLO si los estudiantes contribuyen
+          # vía fork + PR (el flujo recomendado). Si en cambio tienen
+          # push directo a ramas de este mismo repositorio, sí podrían
+          # ver el secreto (y con él, potencialmente exfiltrar la
+          # solución modificando este workflow) -- en ese escenario, usa
+          # un ambiente de GitHub con reviewers obligatorios para este
+          # secreto, o revoca el acceso de escritura directo.
+          repository: <ORG>/caso-A-banca-solucion
+          # (`nivel-1-semiautomatizado`: `nivel-0-manual` solo trae el notebook, no el paquete `banca`.)
+          ref: nivel-1-semiautomatizado
+          token: ${{ secrets.CASO_A_BANCA_SOLUCIONES_TOKEN }}
+          path: caso-A-banca
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias (lab + paquete banca)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r ../../infra-curso-mlops/infra/docker/requirements.txt
+          pip install -e ../../caso-A-banca/proyecto-analitico
+
+      - name: Migrar el esquema de banca (raw/staging/curated + roles)
+        run: |
+          for f in ../../infra-curso-mlops/infra/docker/init-db/sql/banca/*.sql; do
+            PGPASSWORD=postgres psql -h localhost -p 5433 -U postgres -d dw_curso_mlops \
+              -v ON_ERROR_STOP=1 -f "$f"
+          done
+
+      - name: Generar datos sintéticos de banca en raw_banca
+        working-directory: ../../datasets-sinteticos/scoring-crediticio-banca
+        run: python generar_dataset_scoring_crediticio.py
+
+      - name: ETL raw -> curated
+        run: |
+          PGPASSWORD=$DATA_STEWARD_BANCA_PASSWORD psql \
+            -h localhost -p 5433 -U data_steward_banca -d dw_curso_mlops \
+            -v ON_ERROR_STOP=1 -f ../../infra-curso-mlops/infra/etl-raw-a-curated/banca.sql
+
+      - name: Sembrar campeón inicial (tracking local, efímero en el runner)
+        run: python -c "from src.comparar_challenger import sembrar_campeon_inicial; sembrar_campeon_inicial()"
+
+      - name: Entrenar challenger + comparar + decidir (gate real)
+        id: ciclo
+        run: python -m src.comparar_challenger
+
+      - name: Publicar el log de decisiones como artefacto del job
+        uses: actions/upload-artifact@v4
+        with:
+          name: decisiones-promocion
+          path: 04-stack-tecnico/lab-nivel2-cicd/decisiones_promocion.jsonl
+          if-no-files-found: warn
+
+      # Nota pedagógica: este job NO falla el PR si el challenger es
+      # rechazado -- "rechazar un challenger" es un resultado válido y
+      # esperado del gate, no un error del pipeline. Lo que SÍ debe
+      # fallar el PR es que `src/decision.py` tenga un bug (lo cubre el
+      # job anterior) o que el entrenamiento truene por una excepción
+      # (lo cubre el `run` de arriba, que sí propaga el exit code).
